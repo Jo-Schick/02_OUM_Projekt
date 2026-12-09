@@ -1,4 +1,7 @@
 # M5Stack-Fahrradprojekt
+
+> **Modul:** Orientierung und Methoden (Projekt) · **Dozent/in:** – · **Semester:** SoSe 23 (2. Semester) · Medieninformatik, Hochschule Osnabrück
+
 A Project using the M5 Stack Core 1  to identify Roadquality for usage with a bike.
 
 For Project information see the Trello: 
